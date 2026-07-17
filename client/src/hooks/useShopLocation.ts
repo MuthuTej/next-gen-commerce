@@ -3,6 +3,14 @@ import { useCallback, useState } from "react";
 const STORAGE_KEY = "ngc_shop_location";
 
 export type ShopLocation = {
+
+
+
+
+
+
+
+  
   lat: number;
   lng: number;
   label: string;
