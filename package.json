@@ -15,11 +15,11 @@
     "db:migrate": "prisma migrate dev",
     "db:seed": "tsx prisma/seed.ts",
     "db:push": "prisma db push",
-    "postinstall": "npx --yes prisma generate",
+    "postinstall": "prisma generate",
     "test:concurrency": "tsx scripts/concurrency-test.ts"
   },
   "dependencies": {
-    "@prisma/client": "^6.5.0",
+    "@prisma/client": "^6.19.3",
     "bcryptjs": "^3.0.2",
     "jsonwebtoken": "^9.0.2"
   },
